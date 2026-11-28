@@ -1,0 +1,22 @@
+# Python environments
+.venv/
+.venv-*/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary Excel files and the spare workbook
+~$*.xlsx
+PepsiCo_DCF.xlsx.xlsx
+
+# Operating system files
+Thumbs.db
+.DS_Store
