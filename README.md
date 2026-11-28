@@ -73,7 +73,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py --server.port 8503
 ```
 
-Open [http://localhost:8503](http://localhost:8503).
+For local development, run the commands above, then enter `localhost:8503` in your browser. To use the online dashboard, click **Live Demo** at the top of this README.
 
 ## Valuation updates
 
