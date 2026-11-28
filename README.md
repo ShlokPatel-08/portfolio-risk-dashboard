@@ -2,7 +2,7 @@
 
 A Python and Excel finance project combining historical portfolio analysis, market stress testing, bootstrap simulations, and a five-year PepsiCo discounted cash flow valuation.
 
-[Live Demo](https://shlokpatel-08-portfolio-risk-dashboard-app-on30c0.streamlit.app/) | [Excel valuation model](PepsiCo_DCF.xlsx) | [Excel valuation model](PepsiCo_DCF.xlsx)
+[Live Demo](https://shlokpatel-08-portfolio-risk-dashboard-app-on30c0.streamlit.app/) | [Excel valuation model](PepsiCo_DCF.xlsx)
 
 ## Overview
 
