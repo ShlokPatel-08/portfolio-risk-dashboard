@@ -56,15 +56,15 @@ Financial statement amounts are in USD millions; per-share values are in USD. So
 
 Python · Streamlit · pandas · Altair · yfinance · openpyxl · Microsoft Excel
 
-## “Developer setup (optional)”
+## View the dashboard
 
-**Prerequisites**
+[Open the Live Demo](https://shlokpatel-08-portfolio-risk-dashboard-app-on30c0.streamlit.app/)
 
-- Python 3.14, the version used for local development.
-- Git and an internet connection for market data retrieval.
-- Microsoft Excel to edit and recalculate the valuation workbook.
+No installation is needed to use the online dashboard.
 
-With a Python environment active:
+## Developer setup (optional)
+
+To run your own copy, use Python 3.14 and enter these commands in a terminal:
 
 ```bash
 git clone https://github.com/ShlokPatel-08/portfolio-risk-dashboard.git
@@ -72,8 +72,6 @@ cd portfolio-risk-dashboard
 python -m pip install -r requirements.txt
 python -m streamlit run app.py --server.port 8503
 ```
-
-For local development, run the commands above, then enter `localhost:8503` in your browser. To use the online dashboard, click **Live Demo** at the top of this README.
 
 ## Valuation updates
 
