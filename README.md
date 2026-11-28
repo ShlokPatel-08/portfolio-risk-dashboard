@@ -56,7 +56,7 @@ Financial statement amounts are in USD millions; per-share values are in USD. So
 
 Python · Streamlit · pandas · Altair · yfinance · openpyxl · Microsoft Excel
 
-## Run locally
+## “Developer setup (optional)”
 
 **Prerequisites**
 
