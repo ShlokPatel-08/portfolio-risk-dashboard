@@ -8,6 +8,18 @@ A Python and Excel finance project combining historical portfolio analysis, mark
 
 The project examines how stock selection, starting allocations, and market shocks affect portfolio outcomes. It also connects an Excel valuation model to Streamlit, displaying the workbook's saved scenario and valuation results alongside a downloadable model.
 
+## Preview
+
+### Portfolio performance
+
+![Portfolio performance compared with SPY, including ending value and total returns](assets/screenshots/performance.png)
+
+### PepsiCo valuation
+
+![Saved Base scenario showing estimated value per share, hypothetical purchase price, and implied downside](assets/screenshots/pepsico-valuation.png)
+
+Screenshots show example runs; results depend on the selected inputs and data.
+
 ## Features
 
 | Module | Capabilities |
@@ -24,7 +36,7 @@ The project examines how stock selection, starting allocations, and market shock
 
 The app uses adjusted daily prices from Yahoo Finance through `yfinance`. Users select four or five stocks from AAPL, MSFT, JPM, JNJ, and XOM, with SPY as the benchmark.
 
-Portfolios follow a buy-and-hold approach, allowing weights to drift as prices change. Volatility is annualized using 252 trading days. Beta is calculated as portfolio–SPY return covariance divided by SPY return variance. Risk contributions use starting weights and the historical covariance matrix.
+Portfolios follow a buy-and-hold approach, allowing weights to drift as prices change. Volatility is annualized using 252 trading days. Beta is calculated as portfolio–SPY return covariance divided by SPY return variance. Risk contributions use starting weights and the historical covariance matrix. Portfolio results are measured before transaction fees and taxes.
 
 ### Simulation
 
@@ -46,14 +58,22 @@ Python · Streamlit · pandas · Altair · yfinance · openpyxl · Microsoft Exc
 
 ## Run locally
 
-Python 3.14 was used for local development. From the project directory, with a Python environment active:
+**Prerequisites**
+
+- Python 3.14, the version used for local development.
+- Git and an internet connection for market data retrieval.
+- Microsoft Excel to edit and recalculate the valuation workbook.
+
+With a Python environment active:
 
 ```bash
+git clone https://github.com/ShlokPatel-08/portfolio-risk-dashboard.git
+cd portfolio-risk-dashboard
 python -m pip install -r requirements.txt
 python -m streamlit run app.py --server.port 8503
 ```
 
-Local address: [http://localhost:8503](http://localhost:8503).
+Open [http://localhost:8503](http://localhost:8503).
 
 ## Valuation updates
 
@@ -61,10 +81,8 @@ The dashboard reads Excel's saved formula results. Update assumptions in `PepsiC
 
 Downloaded workbooks are independent copies and do not modify the hosted model.
 
-## Model Design and Interpretation
+## Model Design
 
-The project emphasizes transparent calculations, reproducible analysis, and clearly documented assumptions. Users can trace portfolio risk back to individual holdings and follow operating forecasts through to estimated equity value per share.
-
-Historical bootstrap simulations explore return patterns represented in the selected sample, while linear beta-based shocks provide a consistent way to compare market stress scenarios. A holdout check adds a comparison with one subsequent historical period. Portfolio results are measured before transaction fees and taxes.
-
-The Excel DCF makes the relationship between business assumptions and valuation explicit. Scenario and sensitivity analysis show how growth, margins, reinvestment, discount rates, and terminal assumptions influence estimated value. A hypothetical purchase-price input supports comparison across valuation scenarios.
+- **Reproducibility:** documented inputs and fixed simulation seeds make the analysis repeatable for a given dataset and set of inputs.
+- **Scenario analysis:** historical return sampling, linear beta-based shocks, and one historical holdout comparison support exploration of portfolio outcomes.
+- **Valuation transparency:** the DCF connects operating assumptions to estimated equity value through forecasts, scenarios, and sensitivity analysis.
